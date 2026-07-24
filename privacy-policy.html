@@ -128,14 +128,14 @@
     <div><span>App</span><br/>Khmer Calendar (ប្រតិទិនខ្មែរ)</div>
     <div><span>Developer</span><br/>Nimol XYZ</div>
     <div><span>Contact</span><br/><a href="mailto:nimolxyz@gmail.com">nimolxyz@gmail.com</a></div>
-    <div><span>Last updated</span><br/>May 3, 2026</div>
+    <div><span>Last updated</span><br/>July 24, 2026</div>
   </div>
 
   <section>
     <h2>1. Overview</h2>
     <p>Khmer Calendar is a traditional Khmer lunar calendar app. We built it to be simple, private, and offline-first. This policy explains exactly what data we access, why, and how it is handled.</p>
     <div class="highlight">
-      <strong>Short version:</strong> We do not collect, sell, or share your personal data. All your settings are stored locally on your device. The only optional data you ever send us is the feedback message you choose to write.
+      <strong>Short version:</strong> We do not collect, sell, or share your personal data ourselves. All your settings are stored locally on your device, and the only optional data you ever send us directly is the feedback message you choose to write. The app does show ads through Google AdMob, which uses your device's advertising ID to personalize them — see Section 7 for details.
     </div>
   </section>
 
@@ -148,7 +148,11 @@
       </tr>
       <tr>
         <td><span class="badge">INTERNET</span></td>
-        <td>Required for three optional features: sending feedback via Telegram, fetching live gold prices (Yahoo Finance), and fetching exchange rates (National Bank of Cambodia). The app works fully offline without these features.</td>
+        <td>Required for four things: sending feedback via Telegram, fetching live gold prices (Yahoo Finance), fetching exchange rates (National Bank of Cambodia), and loading ads via Google AdMob. The core app works fully offline without these features.</td>
+      </tr>
+      <tr>
+        <td><span class="badge">AD_ID</span></td>
+        <td>Lets Google AdMob use your device's advertising ID to personalize the ads shown in the app. See Section 7 for details.</td>
       </tr>
       <tr>
         <td><span class="badge">READ_CALENDAR</span></td>
@@ -161,6 +165,10 @@
       <tr>
         <td><span class="badge">RECEIVE_BOOT_COMPLETED</span></td>
         <td>Re-schedules your notification alarms after the device is restarted so you continue receiving reminders.</td>
+      </tr>
+      <tr>
+        <td><span class="badge">SCHEDULE_EXACT_ALARM</span></td>
+        <td>Lets the app deliver reminder notifications at the exact time you choose, rather than an approximate time.</td>
       </tr>
     </table>
   </section>
@@ -226,13 +234,17 @@
   <section>
     <h2>7. Advertising &amp; Analytics</h2>
     <p>
-      <span class="badge gray">No Ads</span>
-      <span class="badge gray">No Advertising ID</span>
-      <span class="badge gray">No Analytics SDK</span>
-      <span class="badge gray">No Crash Reporting</span>
-      <span class="badge gray">No Tracking</span>
+      <span class="badge">Contains Ads</span>
+      <span class="badge">Uses Advertising ID</span>
+      <span class="badge green">No Analytics SDK</span>
+      <span class="badge green">No Crash Reporting</span>
     </p>
-    <p>This app contains no advertisements and does not use any third-party analytics, tracking, or crash-reporting libraries.</p>
+    <p>This app shows banner ads served by <strong>Google AdMob</strong>. To select and personalize these ads, AdMob uses your device's advertising ID (Google Advertising ID / AAID) — a resettable identifier that is not tied to your name, email, or any account. We do not receive, store, or have access to this identifier ourselves; it is used directly by Google's ad SDK running on your device.</p>
+    <ul>
+      <li>We do not use any analytics or crash-reporting SDK (e.g. Firebase Analytics, Crashlytics). We have no visibility into how you use the app beyond what AdMob needs to serve and measure ads.</li>
+      <li>You can limit ad personalization at any time via <strong>Android Settings → Google → Ads</strong>, where you can opt out of personalized ads or reset your advertising ID.</li>
+      <li>Google's handling of advertising data is governed by <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policy</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+    </ul>
   </section>
 
   <section>
