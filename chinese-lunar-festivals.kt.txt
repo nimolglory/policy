@@ -1,0 +1,150 @@
+// Generated from data/chinese-lunar-festivals.json — paste over CHINESE_LUNAR_BY_YEAR
+    private val CHINESE_LUNAR_BY_YEAR: Map<Int, List<Holiday>> = mapOf(
+        2025 to listOf(
+            holiday(2025,  1, 23, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2025,  1, 29, "ចូលឆ្នាំចិន (ឆ្នាំម្សាញ់)", "Chinese New Year (Year of the Snake)",   HolidayKind.Cultural),
+            holiday(2025,  5, 31, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2025,  9,  6, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2025, 10,  6, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2026 to listOf(
+            holiday(2026,  2, 11, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2026,  2, 17, "ចូលឆ្នាំចិន (ឆ្នាំមមី)", "Chinese New Year (Year of the Horse)",   HolidayKind.Cultural),
+            holiday(2026,  6, 19, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2026,  8, 27, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2026,  9, 25, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2027 to listOf(
+            holiday(2027,  1, 31, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2027,  2,  6, "ចូលឆ្នាំចិន (ឆ្នាំមមែ)", "Chinese New Year (Year of the Goat)",    HolidayKind.Cultural),
+            holiday(2027,  6,  9, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2027,  8, 16, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2027,  9, 15, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2028 to listOf(
+            holiday(2028,  1, 20, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2028,  1, 26, "ចូលឆ្នាំចិន (ឆ្នាំវក)", "Chinese New Year (Year of the Monkey)",  HolidayKind.Cultural),
+            holiday(2028,  5, 28, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2028,  9,  3, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2028, 10,  3, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2029 to listOf(
+            holiday(2029,  2,  7, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2029,  2, 13, "ចូលឆ្នាំចិន (ឆ្នាំរកា)", "Chinese New Year (Year of the Rooster)", HolidayKind.Cultural),
+            holiday(2029,  6, 16, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2029,  8, 24, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2029,  9, 22, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2030 to listOf(
+            holiday(2030,  1, 27, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2030,  2,  3, "ចូលឆ្នាំចិន (ឆ្នាំច)", "Chinese New Year (Year of the Dog)",     HolidayKind.Cultural),
+            holiday(2030,  6,  5, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2030,  8, 13, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2030,  9, 12, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2031 to listOf(
+            holiday(2031,  1, 17, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2031,  1, 23, "ចូលឆ្នាំចិន (ឆ្នាំកុរ)", "Chinese New Year (Year of the Pig)",     HolidayKind.Cultural),
+            holiday(2031,  6, 24, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2031,  9,  1, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2031, 10,  1, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2032 to listOf(
+            holiday(2032,  2,  5, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2032,  2, 11, "ចូលឆ្នាំចិន (ឆ្នាំជូត)", "Chinese New Year (Year of the Rat)",     HolidayKind.Cultural),
+            holiday(2032,  6, 12, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2032,  8, 20, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2032,  9, 19, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2033 to listOf(
+            holiday(2033,  1, 24, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2033,  1, 31, "ចូលឆ្នាំចិន (ឆ្នាំឆ្លូវ)", "Chinese New Year (Year of the Ox)",      HolidayKind.Cultural),
+            holiday(2033,  6,  1, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2033,  8,  9, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2033,  9,  8, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2034 to listOf(
+            holiday(2034,  2, 12, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2034,  2, 19, "ចូលឆ្នាំចិន (ឆ្នាំខាល)", "Chinese New Year (Year of the Tiger)",   HolidayKind.Cultural),
+            holiday(2034,  6, 20, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2034,  8, 28, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2034,  9, 27, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2035 to listOf(
+            holiday(2035,  2,  1, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2035,  2,  8, "ចូលឆ្នាំចិន (ឆ្នាំថោះ)", "Chinese New Year (Year of the Rabbit)",  HolidayKind.Cultural),
+            holiday(2035,  6, 10, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2035,  8, 18, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2035,  9, 16, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2036 to listOf(
+            holiday(2036,  1, 21, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2036,  1, 28, "ចូលឆ្នាំចិន (ឆ្នាំរោង)", "Chinese New Year (Year of the Dragon)",  HolidayKind.Cultural),
+            holiday(2036,  5, 30, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2036,  9,  5, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2036, 10,  4, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2037 to listOf(
+            holiday(2037,  2,  8, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2037,  2, 15, "ចូលឆ្នាំចិន (ឆ្នាំម្សាញ់)", "Chinese New Year (Year of the Snake)",   HolidayKind.Cultural),
+            holiday(2037,  6, 18, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2037,  8, 25, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2037,  9, 24, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2038 to listOf(
+            holiday(2038,  1, 28, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2038,  2,  4, "ចូលឆ្នាំចិន (ឆ្នាំមមី)", "Chinese New Year (Year of the Horse)",   HolidayKind.Cultural),
+            holiday(2038,  6,  7, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2038,  8, 15, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2038,  9, 13, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2039 to listOf(
+            holiday(2039,  1, 18, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2039,  1, 24, "ចូលឆ្នាំចិន (ឆ្នាំមមែ)", "Chinese New Year (Year of the Goat)",    HolidayKind.Cultural),
+            holiday(2039,  5, 27, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2039,  9,  3, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2039, 10,  2, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2040 to listOf(
+            holiday(2040,  2,  6, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2040,  2, 12, "ចូលឆ្នាំចិន (ឆ្នាំវក)", "Chinese New Year (Year of the Monkey)",  HolidayKind.Cultural),
+            holiday(2040,  6, 14, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2040,  8, 22, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2040,  9, 20, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2041 to listOf(
+            holiday(2041,  1, 26, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2041,  2,  1, "ចូលឆ្នាំចិន (ឆ្នាំរកា)", "Chinese New Year (Year of the Rooster)", HolidayKind.Cultural),
+            holiday(2041,  6,  3, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2041,  8, 11, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2041,  9, 10, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2042 to listOf(
+            holiday(2042,  1, 15, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2042,  1, 22, "ចូលឆ្នាំចិន (ឆ្នាំច)", "Chinese New Year (Year of the Dog)",     HolidayKind.Cultural),
+            holiday(2042,  6, 22, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2042,  8, 30, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2042,  9, 28, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2043 to listOf(
+            holiday(2043,  2,  3, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2043,  2, 10, "ចូលឆ្នាំចិន (ឆ្នាំកុរ)", "Chinese New Year (Year of the Pig)",     HolidayKind.Cultural),
+            holiday(2043,  6, 11, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2043,  8, 19, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2043,  9, 17, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2044 to listOf(
+            holiday(2044,  1, 23, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2044,  1, 30, "ចូលឆ្នាំចិន (ឆ្នាំជូត)", "Chinese New Year (Year of the Rat)",     HolidayKind.Cultural),
+            holiday(2044,  5, 31, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2044,  8,  8, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2044, 10,  5, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        ),
+        2045 to listOf(
+            holiday(2045,  2, 10, "ពិធីសែនចង្ក្រាន", "Kitchen God Festival",                   HolidayKind.Cultural),
+            holiday(2045,  2, 17, "ចូលឆ្នាំចិន (ឆ្នាំឆ្លូវ)", "Chinese New Year (Year of the Ox)",      HolidayKind.Cultural),
+            holiday(2045,  6, 19, "នំចាំង", "Sticky Rice Dumplings (Zongzi)",         HolidayKind.Cultural),
+            holiday(2045,  8, 27, "ពិធីបុណ្យសែនខ្មោច", "Ghost Festival",                         HolidayKind.Cultural),
+            holiday(2045,  9, 25, "ពិធីបុណ្យសែនព្រះខែ", "Mid-Autumn Festival",                    HolidayKind.Cultural)
+        )
+    )

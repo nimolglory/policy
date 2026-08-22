@@ -1,0 +1,986 @@
+{
+  "schema": "khmer-calendar/chinese-lunar-festivals@1",
+  "purpose": "Input table for KhmerHolidays.CHINESE_LUNAR_BY_YEAR. These five festivals follow the CHINESE lunar calendar, not Khmer Chhankitek, so they cannot be derived by the app's lunar engine and must be tabulated.",
+  "kindValues": [
+    "Public",
+    "Religious",
+    "Royal",
+    "Observance",
+    "Cultural"
+  ],
+  "fields": {
+    "date": "Gregorian date, ISO yyyy-MM-dd",
+    "nameKh": "Khmer display name (matches the strings already used in the app)",
+    "nameEn": "English display name",
+    "kind": "one of kindValues -> HolidayKind",
+    "lunarRule": "the Chinese lunar date this is defined by; for traceability, not parsed",
+    "presentInApp": "true = row already in CHINESE_LUNAR_BY_YEAR; false = missing, this is new",
+    "verified": "flip to true once you have confirmed the date against your own source"
+  },
+  "computedBy": "Chinese lunar calendar computed astronomically: Meeus new moons + apparent solar longitude, evaluated in China Standard Time (UTC+8), winter-solstice month-11 rule with leap month = first month lacking a zhongqi. Chinese New Year validated 16/16 against published dates 2020-2035; all five rules reproduce the app's verified 2026 row.",
+  "coverage": {
+    "from": "2025-01-01",
+    "to": "2045-12-31",
+    "missingRows": 98,
+    "totalRows": 105
+  },
+  "leapMonths": {
+    "2025": 6,
+    "2028": 5,
+    "2031": 3,
+    "2034": 11,
+    "2036": 6,
+    "2039": 5,
+    "2042": 2,
+    "2044": 7
+  },
+  "leapMonthNote": "Chinese leap months in range, for sanity-checking row spacing. Festivals always fall in the regular month, never the leap one, so e.g. 2044 (leap 7) has 58 days between Ghost Festival (m7 d15) and Mid-Autumn (m8 d15).",
+  "namingNote": "Chinese-New-Year zodiac names here use the app's standard KhmerLocale.zodiacAnimals spellings (ម្សាញ់ Snake, មមែ Goat). The rows currently in the app use ងូ for 2025 and ម្ទា for 2027 instead; change these back if that wording is deliberate.",
+  "events": [
+    {
+      "date": "2025-01-23",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2025-01-29",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំម្សាញ់)",
+      "nameEn": "Chinese New Year (Year of the Snake)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2025-05-31",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2025-09-06",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2025-10-06",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2026-02-11",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2026-02-17",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំមមី)",
+      "nameEn": "Chinese New Year (Year of the Horse)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2026-06-19",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2026-08-27",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2026-09-25",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2027-01-31",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2027-02-06",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំមមែ)",
+      "nameEn": "Chinese New Year (Year of the Goat)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": true,
+      "verified": false
+    },
+    {
+      "date": "2027-06-09",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2027-08-16",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2027-09-15",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2028-01-20",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2028-01-26",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំវក)",
+      "nameEn": "Chinese New Year (Year of the Monkey)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2028-05-28",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2028-09-03",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2028-10-03",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2029-02-07",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2029-02-13",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំរកា)",
+      "nameEn": "Chinese New Year (Year of the Rooster)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2029-06-16",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2029-08-24",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2029-09-22",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2030-01-27",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2030-02-03",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំច)",
+      "nameEn": "Chinese New Year (Year of the Dog)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2030-06-05",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2030-08-13",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2030-09-12",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2031-01-17",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2031-01-23",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំកុរ)",
+      "nameEn": "Chinese New Year (Year of the Pig)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2031-06-24",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2031-09-01",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2031-10-01",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2032-02-05",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2032-02-11",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំជូត)",
+      "nameEn": "Chinese New Year (Year of the Rat)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2032-06-12",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2032-08-20",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2032-09-19",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2033-01-24",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2033-01-31",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំឆ្លូវ)",
+      "nameEn": "Chinese New Year (Year of the Ox)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2033-06-01",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2033-08-09",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2033-09-08",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2034-02-12",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2034-02-19",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំខាល)",
+      "nameEn": "Chinese New Year (Year of the Tiger)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2034-06-20",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2034-08-28",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2034-09-27",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2035-02-01",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2035-02-08",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំថោះ)",
+      "nameEn": "Chinese New Year (Year of the Rabbit)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2035-06-10",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2035-08-18",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2035-09-16",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2036-01-21",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2036-01-28",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំរោង)",
+      "nameEn": "Chinese New Year (Year of the Dragon)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2036-05-30",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2036-09-05",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2036-10-04",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2037-02-08",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2037-02-15",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំម្សាញ់)",
+      "nameEn": "Chinese New Year (Year of the Snake)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2037-06-18",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2037-08-25",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2037-09-24",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2038-01-28",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2038-02-04",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំមមី)",
+      "nameEn": "Chinese New Year (Year of the Horse)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2038-06-07",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2038-08-15",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2038-09-13",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2039-01-18",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2039-01-24",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំមមែ)",
+      "nameEn": "Chinese New Year (Year of the Goat)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2039-05-27",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2039-09-03",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2039-10-02",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2040-02-06",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2040-02-12",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំវក)",
+      "nameEn": "Chinese New Year (Year of the Monkey)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2040-06-14",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2040-08-22",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2040-09-20",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2041-01-26",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2041-02-01",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំរកា)",
+      "nameEn": "Chinese New Year (Year of the Rooster)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2041-06-03",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2041-08-11",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2041-09-10",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2042-01-15",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2042-01-22",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំច)",
+      "nameEn": "Chinese New Year (Year of the Dog)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2042-06-22",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2042-08-30",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2042-09-28",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2043-02-03",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2043-02-10",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំកុរ)",
+      "nameEn": "Chinese New Year (Year of the Pig)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2043-06-11",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2043-08-19",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2043-09-17",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2044-01-23",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2044-01-30",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំជូត)",
+      "nameEn": "Chinese New Year (Year of the Rat)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2044-05-31",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2044-08-08",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2044-10-05",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2045-02-10",
+      "nameKh": "ពិធីសែនចង្ក្រាន",
+      "nameEn": "Kitchen God Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 12 day 24",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2045-02-17",
+      "nameKh": "ចូលឆ្នាំចិន (ឆ្នាំឆ្លូវ)",
+      "nameEn": "Chinese New Year (Year of the Ox)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 1 day 1",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2045-06-19",
+      "nameKh": "នំចាំង",
+      "nameEn": "Sticky Rice Dumplings (Zongzi)",
+      "kind": "Cultural",
+      "lunarRule": "CN month 5 day 5",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2045-08-27",
+      "nameKh": "ពិធីបុណ្យសែនខ្មោច",
+      "nameEn": "Ghost Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 7 day 15",
+      "presentInApp": false,
+      "verified": false
+    },
+    {
+      "date": "2045-09-25",
+      "nameKh": "ពិធីបុណ្យសែនព្រះខែ",
+      "nameEn": "Mid-Autumn Festival",
+      "kind": "Cultural",
+      "lunarRule": "CN month 8 day 15",
+      "presentInApp": false,
+      "verified": false
+    }
+  ]
+}
