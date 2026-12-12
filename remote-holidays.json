@@ -1,7 +1,7 @@
 {
   "schema": "khmer-calendar/holidays@1",
-  "updated": "2026-08-22",
-  "note": "Additive holiday feed read at runtime by RemoteHolidayRepository. Rows here EXTEND the app's built-in calendar; they never remove anything. A row that duplicates a built-in holiday (same date + same nameEn) is ignored. Built-in coverage today: Khmer-lunar holidays are derived for any year; Chinese-lunar festivals are tabulated 2025-2045. Add 2046+ here.",
+  "updated": "2026-12-12",
+  "note": "Additive holiday feed read at runtime by RemoteHolidayRepository. Rows here EXTEND the app's built-in calendar; they never remove anything. A row that duplicates a built-in holiday (same date + same nameEn) is ignored. Built-in coverage today: Khmer-lunar holidays are derived for any year; Chinese-lunar festivals are tabulated 2025-2045. Add 2046+ here. Temporary: 2027-05-20 Visak Bochea row marks the day off for app versions released before Visak Bochea became official in the built-in calendar; remove once most users have updated.",
   "kindValues": [
     "Public",
     "Religious",
@@ -10,6 +10,13 @@
     "Cultural"
   ],
   "events": [
+    {
+      "date": "2027-05-20",
+      "nameKh": "ថ្ងៃឈប់សម្រាកបុណ្យវិសាខបូជា",
+      "nameEn": "Visak Bochea (Public Holiday)",
+      "kind": "Religious",
+      "official": true
+    },
     {
       "date": "2046-01-30",
       "nameKh": "ពិធីសែនចង្ក្រាន",
@@ -462,8 +469,8 @@
     }
   ],
   "coverage": {
-    "from": "2046-01-01",
+    "from": "2027-05-20",
     "to": "2060-12-31",
-    "rows": 75
+    "rows": 76
   }
 }
